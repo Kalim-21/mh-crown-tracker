@@ -2,7 +2,7 @@
 
 A free web app that helps you tell whether a Monster Hunter monster is a **big or small gold crown**, by using your hunter as a ruler.
 
-**Live app:** [your Netlify link]
+**Live app:** https://mh-crown-tracker.netlify.app/
 
 ## The idea
 
